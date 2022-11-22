@@ -1,4 +1,4 @@
-## [Go Back?](https://github.com/JoDotNet/Redon-Bot-Documentation/wiki/Homepage)
+## [Go Back?](https://github.com/JoDotNet/Redon-Bot-Documentation/wiki)
 
 <br/>
 
