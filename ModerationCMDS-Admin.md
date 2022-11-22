@@ -2,15 +2,6 @@
 
 <br/>
 
-# Moderation Commands // Admin
-
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-
 ## /clear {amount}
 Purges a certain amount of messages from the chat.
 <br/>
