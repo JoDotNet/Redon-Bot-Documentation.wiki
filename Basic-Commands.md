@@ -16,3 +16,15 @@ Check the current version the bot runs on.
 
 ## /membercount
 Get the total amount of members in the server.
+
+<br/>
+<br/>
+
+## /userinfo {user}
+Get information about a user. This way you can check if they are an official staff member.
+
+<br/>
+
+**Return Example:**
+<br/>
+![](https://github.com/JoDotNet/Redon-Bot-Documentation/blob/main/Images/userinfo.png)
