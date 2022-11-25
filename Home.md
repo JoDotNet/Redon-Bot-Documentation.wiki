@@ -5,4 +5,5 @@
 <br/>
 
 ## Categories
+* [Basic Commands](https://github.com/JoDotNet/Redon-Bot-Documentation/wiki/Basic-Commands)
 * [Moderation](https://github.com/JoDotNet/Redon-Bot-Documentation/wiki/Moderation)
