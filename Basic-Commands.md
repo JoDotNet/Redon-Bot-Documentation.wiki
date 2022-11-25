@@ -10,3 +10,9 @@ Gets the Bot's response time, which is helpful if it is responding slowly or lag
 
 ## /v
 Check the current version the bot runs on.
+
+<br/>
+<br/>
+
+## /membercount
+Get the total amount of members in the server.
