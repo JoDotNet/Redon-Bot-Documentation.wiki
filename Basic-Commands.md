@@ -28,3 +28,33 @@ Get information about a user. This way you can check if they are an official sta
 **Return Example:**
 <br/>
 ![](https://github.com/JoDotNet/Redon-Bot-Documentation/blob/main/Images/userinfo.png)
+
+
+<br/>
+<br/>
+<br/>
+
+# **Support**
+
+## /support {option}
+Opens a support ticket in your name.
+
+<br/>
+
+Options:
+| Options                |
+|------------------------|
+| YouTube Supporter Role |
+| Twitch Sub Role        |
+| Founders Role          |
+| Staff Application      |
+| Partner Application    |
+| Other                  |
+
+<br/>
+<br/>
+
+## /close
+Closes a ticket in your name
+
+**NOTE:** _YOU HAVE TO BE IN YOUR SUPPORT TICKET CHANNEL_
